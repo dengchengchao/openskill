@@ -1,0 +1,4 @@
+interface:
+  display_name: "分层逐段读书"
+  short_description: "按两遍阅读习惯生成章节地图、问题答案与逐段解释，支持万兴脑图"
+  default_prompt: "请用 $layered-book-reading 按我的两遍阅读习惯总结这本书的指定章节，先给主线和问题答案，再逐段展开解释。"
